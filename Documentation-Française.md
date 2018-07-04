@@ -40,7 +40,7 @@ Le nom et l'extension des fichiers XML n'ont pas d'importance car l'application 
       <td>Couleur de l'arrière-plan</td>
    </tr>
    <tr>
-       <td><i>opacity (Prochaine release)</i></td>
+       <td>opacity</td>
        <td>&lsaquo;param name="opacity" value="0,8"/&rsaquo;</td>
        <td>"1,0"</td>
        <td>Double (0,0 à 1,0)</td>
@@ -61,7 +61,7 @@ Le nom et l'extension des fichiers XML n'ont pas d'importance car l'application 
       <td>Durée de l'affichage en seconde</td>
    </tr>
    <tr>
-       <td><i>iconPath (Prochaine release)</i></td>
+       <td>iconPath</td>
        <td>&lsaquo;param name="iconPath" value="./img.png"/&rsaquo;</td>
        <td>""</td>
        <td>String (Chemin de fichier)</td>
@@ -82,14 +82,7 @@ Le nom et l'extension des fichiers XML n'ont pas d'importance car l'application 
    <th>Format de valeur</th>
    <th>Information</th>
    <tr>
-       <td><b>logsEnable (Sera supprimé dans la prochaine release)</b></td>
-       <td>&lsaquo;param name="logEnable" value="true"/&rsaquo;</td>
-       <td>"false"</td>
-       <td>Boolean</td>
-      <td>Affichage des logs dans le fichier ".\Notification.log"</td>
-   </tr>
-   <tr>
-       <td>fileLogsPath (Prochaine release)</td>
+       <td>fileLogsPath</td>
        <td>&lsaquo;param name="fileLogsPath" value="./notifications.log"/&rsaquo;</td>
        <td>""</td>
        <td>String</td>
