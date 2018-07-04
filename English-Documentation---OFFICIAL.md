@@ -40,7 +40,7 @@ The name and extension of the XML files are not important because the applicatio
       <td>Background color</td>
    </tr>
    <tr>
-       <td><i>opacity (Next release)</i></td>
+       <td>opacity</td>
        <td>&lsaquo;param name="opacity" value="0,8"/&rsaquo;</td>
        <td>"1,0"</td>
        <td>Double (0,0 à 1,0)</td>
@@ -61,7 +61,7 @@ The name and extension of the XML files are not important because the applicatio
       <td>Display duration in seconds</td>
    </tr>
    <tr>
-       <td><i>iconPath (Next release)</i></td>
+       <td>iconPath</td>
        <td>&lsaquo;param name="iconPath" value="./img.png"/&rsaquo;</td>
        <td>""</td>
        <td>String (Chemin de fichier)</td>
@@ -82,14 +82,7 @@ The name and extension of the XML files are not important because the applicatio
    <th>Value format</th>
    <th>Information</th>
    <tr>
-       <td><b>logsEnable (will be deleted in the next release)</b></td>
-       <td>&lsaquo;param name="logEnable" value="true"/&rsaquo;</td>
-       <td>"false"</td>
-       <td>Boolean</td>
-      <td>Displaying logs in the file".\Notification.log"</td>
-   </tr>
-   <tr>
-       <td><i>fileLogsPath (Next release)</i></td>
+       <td>fileLogsPath</td>
        <td>&lsaquo;param name="fileLogsPath" value="./notifications.log"/&rsaquo;</td>
        <td>""</td>
        <td>String</td>
