@@ -82,11 +82,18 @@ Le nom et l'extension des fichiers XML n'ont pas d'importance car l'application 
    <th>Format de valeur</th>
    <th>Information</th>
    <tr>
-       <td>logsEnable</td>
+       <td><b>logsEnable (Sera supprimé dans la prochaine release)</b></td>
        <td>&lsaquo;param name="logEnable" value="true"/&rsaquo;</td>
        <td>"false"</td>
        <td>Boolean</td>
       <td>Affichage des logs dans le fichier ".\Notification.log"</td>
+   </tr>
+   <tr>
+       <td>fileLogsPath (Prochaine release)</td>
+       <td>&lsaquo;param name="fileLogsPath" value="./notifications.log"/&rsaquo;</td>
+       <td>""</td>
+       <td>String</td>
+      <td>Chemin du fichier de logs <br>!!! Si ce paramètres n'est pas présent, les logs sont désactivés</td>
    </tr>
    <tr>
        <td>notificationsFolder</td>
