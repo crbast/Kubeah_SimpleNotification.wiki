@@ -93,7 +93,7 @@ The name and extension of the XML files are not important because the applicatio
        <td>&lsaquo;param name="fileLogsPath" value="./notifications.log"/&rsaquo;</td>
        <td>""</td>
        <td>String</td>
-      <td>Log file path. <br>!!! If this parameter is not present, the logs are disabled</td>
+      <td>Logs file path. <br>!!! If this parameter is not present, the logs are disabled</td>
    </tr>
    <tr>
        <td>notificationsFolder</td>
