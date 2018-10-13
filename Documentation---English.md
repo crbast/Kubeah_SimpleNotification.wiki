@@ -124,3 +124,11 @@ The name and extension of the XML files are not important because the applicatio
 <br>
    The parameters are the same as those of the XML notification file.
 </p>
+
+<h3>Use application</h3>
+<h4>C# example</h4>
+<code>var currentDirectory = Directory.GetCurrentDirectory();</code><br>
+<code>var executablePath = $@"{currentDirectory}.\App\WindowsNotification.exe";</code><br>
+<code>var p = new Process{StartInfo = new ProcessStartInfo(executablePath)};</code><br>
+<code>p.StartInfo.WorkingDirectory = Path.GetDirectoryName(executablePath);</code><br>
+<code>p.Start();</code>
