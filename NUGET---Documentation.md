@@ -15,8 +15,15 @@ There are no dependencies to install
 
 #### Object customization 
 
-`notification.set*;`
+`notification.Set*;`
 
 #### Show object
 
 `notification.Show();`
+
+### Hello World
+```
+Notification notification = new Notification();
+notification.SetContent("Hello World");
+notification.Show();
+```
