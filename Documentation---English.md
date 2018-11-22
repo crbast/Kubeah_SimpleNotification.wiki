@@ -110,7 +110,7 @@ The name and extension of the XML files are not important because the applicatio
        <td>&lsaquo;param name="saveNotifications" value="true"/&rsaquo;</td>
        <td>"false"</td>
        <td>Boolean</td>
-      <td>File retention after the file is displayed</td>
+      <td>Retention of the file after the notification is displayed</td>
    </tr>
 </table>
 <br>
