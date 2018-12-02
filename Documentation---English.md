@@ -43,7 +43,7 @@ The name and extension of the XML files are not important because the applicatio
        <td>opacity</td>
        <td>&lsaquo;param name="opacity" value="0,8"/&rsaquo;</td>
        <td>"1,0"</td>
-       <td>Double (0,0 à 1,0)</td>
+       <td>Double (0,0 to 1,0)</td>
       <td>Opacity of the notification. Values are written with a comma.</td>
    </tr>
    <tr>
@@ -64,7 +64,7 @@ The name and extension of the XML files are not important because the applicatio
        <td>iconPath</td>
        <td>&lsaquo;param name="iconPath" value="./img.png"/&rsaquo;</td>
        <td>""</td>
-       <td>String (Chemin de fichier)</td>
+       <td>String (File path)</td>
       <td>Icon of the notification. The images are in 32x32 format</td>
    </tr>
 </table>
